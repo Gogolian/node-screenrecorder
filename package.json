@@ -1,0 +1,15 @@
+{
+  "name": "node-screenrecorder",
+  "version": "1.0.0",
+  "description": "Record the screen or a screen region to GIF or video using ffmpeg.",
+  "main": "src/index.js",
+  "bin": {
+    "screenrecorder": "bin/screenrecorder.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
