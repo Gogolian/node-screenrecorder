@@ -1,0 +1,19 @@
+node_modules/
+npm-debug.log*
+yarn-error.log
+.npm/
+coverage/
+.nyc_output/
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Recordings produced while testing locally
+*.gif
+*.mp4
+*.mkv
+*.mov
+*.webm
+!test/**/*.gif
+!test/**/*.mp4

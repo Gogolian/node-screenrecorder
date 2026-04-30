@@ -1,15 +1,44 @@
 {
   "name": "node-screenrecorder",
-  "version": "1.0.0",
-  "description": "Record the screen or a screen region to GIF or video using ffmpeg.",
+  "version": "2.0.0",
+  "description": "Record the whole screen or a region to GIF or video using ffmpeg, from Node.js or the command line.",
   "main": "src/index.js",
   "bin": {
     "screenrecorder": "bin/screenrecorder.js"
   },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "start": "node bin/screenrecorder.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "keywords": [
+    "screen",
+    "recorder",
+    "screencast",
+    "screen-capture",
+    "gif",
+    "mp4",
+    "webm",
+    "ffmpeg",
+    "cli"
+  ],
+  "author": "node-screenrecorder contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gogolian/node-screenrecorder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gogolian/node-screenrecorder/issues"
+  },
+  "homepage": "https://github.com/Gogolian/node-screenrecorder#readme"
 }
