@@ -85,7 +85,11 @@ function parseArgs(args) {
     throw new Error('An output path is required. Use --output recording.gif or pass it as the last argument.');
   }
 
-  const inferredFormat = options.output.split('.').pop().toLowerCase();
+  const extensionIndex = options.output.lastIndexOf('.');
+  if (!options.format && extensionIndex <= 0) {
+    throw new Error('Output path must include a supported extension or use --format.');
+  }
+  const inferredFormat = extensionIndex > 0 ? options.output.slice(extensionIndex + 1).toLowerCase() : undefined;
   options.format = options.format || inferredFormat;
 
   if (options.format !== 'gif' && !VIDEO_EXTENSIONS.has(options.format)) {
